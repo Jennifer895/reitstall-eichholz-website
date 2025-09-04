@@ -1,0 +1,316 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:wght@300&display=swap');/*Import einer Font-Family*/
+body{
+	font-family:Ubuntu, sans-serif;
+	margin:0;
+	padding:0%;
+}
+#start{
+	display:flex;
+	flex-direction:column;
+	justify-content:space-evenly;
+	align-items:flex-end;
+	align-content:center;
+	position:relative;
+	text-align:center;
+	height:500px;
+}
+#start::before{
+	content:"";
+	position:absolute;
+	top:0px;
+	left:0px;
+	right:0px;
+	bottom:0px;
+	background: url("images/titelbild.jpg");
+	background-size:cover;
+	background-blend-mode:multiply;
+	opacity: 0.5;
+}
+#start h1, #start p{
+	position:relative;
+	flex-grow:1;
+	background-color:transparent;
+}
+#start aside{
+	float:right;
+	position:relative;
+	margin-right:0%;
+}
+#start p{
+	margin-top:-10%;
+}
+nav{
+    display:grid;
+	grid-template-columns:1fr 1fr 1fr 1fr 1fr;
+	top:0;
+	margin-bottom:5%;
+	width:100%;
+	background-color:#2E4600;
+	text-align:center;
+	padding-top:5px;
+	height:40px;
+	margin-bottom:100px;
+	position:Sticky;
+	top:0px;
+	right:0;
+	left:0;
+}
+nav a{
+	padding-right:5px;
+	}
+nav img{
+	position:relative;
+	top:0;
+	height:100px;
+	width:170px;
+	padding:0px;
+	margin-bottom:-50px;
+	padding:5px;
+}
+nav p{
+	color:#A2C523;
+	font-variant:small-caps;
+	margin-top:0;
+}
+a{
+	font-variant:small-caps;
+	text-decoration:none;
+	color:white;
+}
+a:hover{
+	color:#A2C523;
+}
+h1{
+	padding:20px;
+	width: 70%;
+	background-color:#A2C523;
+}
+p{	
+	padding:10px;
+	hyphens:auto;
+	text-align:justify;
+}
+footer, footer nav{
+	background-color:#2E4600;
+	display:grid;
+	grid-template-columns: 2fr 1fr 1fr 1fr;
+}
+footer{
+	position:Sticky;
+	bottom:0px;
+	right:0;
+	left:0;
+	padding-top:5px;
+	padding-top:5px;
+	height:20px;
+	margin-top:100px;
+}
+footer a {
+	padding-right:5px;
+}
+footer a #impressumLink{
+	
+}
+footer img{
+	position:relative;
+	bottom:0;
+	height:70px;
+	width:120px;
+	padding:0px;
+	margin-top:-50px;
+	padding:5px;
+}
+footer p{
+	color:#A2C523;
+	font-variant:small-caps;
+	margin:0;
+	padding:0;
+	padding-left:10px;
+}
+section{
+	display:flex;
+	flex-direction:row;
+	flex-wrap:wrap;
+	justify-content:space-evenly;
+	align-items:center;
+	margin-bottom:15px;
+}
+figurecaption{
+	padding-top:0;
+	position:relative;
+	margin-top:0;
+}
+#anlage, #reitunterichtBerit{
+	background-color:#A2C523
+}
+h3{
+	padding:10px;
+}
+h4{
+	padding:10px;
+}
+table th, table, td , table tr{
+	padding:10px;
+}
+#anlage, #reitunterichtBerit{
+	background-color:#A2C523
+}
+#preisliste th, #preisliste td, #preisliste tr{
+	text-align:left;
+	border-bottom: #A2C523 2px solid;
+	width:70%;
+}
+#hallenbelegungsplan{
+	width:100%;
+	padding:30px;
+	margin-bottom:-40px;
+	padding-right:30px;
+}
+#partnerDesMonats{
+	width:50%;
+}
+#tierDesMonats{
+	width:50%;
+	margin-top:15%
+}
+#tabelleMitBildstaffel{
+	display: grid;
+	grid-template-columns:70% 30%;
+}
+#mittelbildPreisliste{
+	position:relative;
+	z-index:1;
+	right:-50%;
+	left:50%;
+	top:50%;
+	bottom:50%;
+	margin-left:-33%;
+}
+#monatsbildmittelbildHallenbelegungsplan{
+	position:relative;
+	z-index:1;
+	left:-40%;
+	right:60%;
+	top:50%;
+	bottom:50%;
+	margin-right:-50%;
+}
+#bilderHallenplan{
+	width:20%;
+	background-color:#A2C523;
+	padding:15px;
+	margin-left:-30px;
+}
+#bilderHallenplan img{
+	width:130%;
+	margin-left:70%;
+	padding:30px;
+	padding-bottom:0;
+}
+#h3PdM{
+	width:50%;
+	height:5%;
+}
+#tierDesMonats{
+	width:50%
+}
+#partnerDesMonats{
+	position:absolute;
+	left:0px;
+	height:15%
+}
+.required::after{
+	content:' *';
+}
+.logo:hover{
+		border:2px solid #A2C523;
+		padding:0px;
+	}
+.seitenbilder{
+	display:flex;
+	flex-direction:column;
+}
+.seitenbilder img{
+	flex-shrink:1;
+	width:50%;
+	margin-bottom:-20px;
+	margin-top:-20px;
+}
+.bildBeschriftung{
+	padding:0;
+	margin-bottom:-15px;
+}
+.brownBackground{
+	background-color:#D5C9B1;
+}
+.extererLink{
+	color:blue;
+}
+.christiane{
+	background-color:#F78181;
+}
+.tanja{
+	background-color:#F5D0A9;
+}
+.kira{
+	background-color:#E3F6CE;
+}
+.jill{
+	background-color:#A9F5D0;
+}
+.melanie{ 
+	background-color:#A9F5F2;
+}
+.doki{
+	background-color:#A9E2F3;
+}
+.marion{
+	background-color:#A9A9F5;
+}
+.ruth{
+	background-color:#F5A9BC;
+}
+@media (max-width:700px){
+	#hallenbelegungsplan, #hallenbelegungsplan th, #hallenbelegungsplan td, #hallenbelegungsplan tr{
+		font-size:0.9em;
+		padding:2px;
+	}
+	#service img, #anlage img, #boxenFutter img, #reitunterichtBerit img{
+		width:50%;
+	}
+	#partnerDesMonats{
+		width:35%;
+	}
+	#tierDesMonats{
+		width:100%;
+		margin-top:70%;
+	}
+	#bilderHallenplan{
+		margin-top:15%;
+		margin-left:5%;
+	}
+	#partnerDesMonats{
+		position:absolute;
+		left:0px;
+		height:15%;
+	}
+	footer{
+		position:relative;
+	}
+	table{
+		margin-left:10px;
+	}
+	nav{
+		position:relative;
+	}
+	#form th, #form td, #form tr{
+		padding:0px;
+	}
+	.logo{
+		width:100px;
+		height:70px;
+	}
+	nav p, footer p{
+	background-color:#2E4600;
+	}
+}
